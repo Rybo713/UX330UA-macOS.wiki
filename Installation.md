@@ -4,6 +4,7 @@
 ## For Installation: 
 * Use the guide from https://github.com/hieplpvip/ASUS-ZENBOOK-HACKINTOSH
 ## OR
+### Must use HFS+ (No APFS Support)
 * Use my repo and copy everything from my CLOVER folder to your newly installed CLOVER folder.
 * Use KextBeast provided in Tools folder and install all kexts from my /L/E folder to ur /L/E folder
 * Use KextBeast to install X86PlatformPluginInjector.kext to /L/E
