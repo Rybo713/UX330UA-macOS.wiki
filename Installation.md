@@ -1,4 +1,4 @@
-# Welcome to the UX330UA-macOS Wiki!
+# Welcome to the UX330UA-macOS Installation
 ![UX330UAK](https://laptoping.com/specs/wp-content/uploads/2017/05/Asus-Zenbook-UX330UA-AH54-AH5Q-2.png)
 
 ## For Installation: 
