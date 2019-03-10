@@ -1,6 +1,7 @@
 # Welcome to the UX330UA-macOS Installation
 ![UX330UAK](https://laptoping.com/specs/wp-content/uploads/2017/05/Asus-Zenbook-UX330UA-AH54-AH5Q-2.png)
 
+## Note: Use the Tools.sh to disable TouchID and gatekeeper.
 ## For Installation: 
 * Use the guide from https://github.com/hieplpvip/ASUS-ZENBOOK-HACKINTOSH
 ## OR
