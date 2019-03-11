@@ -4,6 +4,8 @@
 ## Note: Use the Tools.sh to disable TouchID and gatekeeper.
 ## For Installation: 
 * Use the guide from https://github.com/hieplpvip/ASUS-ZENBOOK-HACKINTOSH
+* Use modified kexts down below
+
 ## OR
 ### Must use HFS+ (No APFS Support)
 * Use my repo and copy everything from my CLOVER folder to your newly installed CLOVER folder.
