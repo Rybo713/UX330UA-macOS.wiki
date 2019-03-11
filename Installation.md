@@ -11,8 +11,11 @@
 * Use KextBeast to install X86PlatformPluginInjector.kext to /L/E
 * Reboot
 
-## For modified kexts: 
-* Use VoodooI2C and VoodooI2CHID kexts from Library/Extensions from my repo
+## For modified kexts: Use kexts from Library/Extensions from my repo
+* VoodooI2C
+* VoodooI2CHID
+* CPUFriend
+* CPUFriendDataProvider
 
 ## Credits:
 * hieplpvip (For the amazing Asus Zenbook Guide) https://github.com/hieplpvip/ASUS-ZENBOOK-HACKINTOSH
