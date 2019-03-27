@@ -7,11 +7,12 @@
 * Use modified kexts down below
 
 ## OR
-### Must use HFS+ (No APFS Support)
+### Must use APFS (No HFS+J Support)
 * Use my repo and copy everything from my CLOVER folder to your newly installed CLOVER folder.
 * Use KextBeast provided in Tools folder and install all kexts from my /L/E folder to ur /L/E folder
 * Use KextBeast to install X86PlatformPluginInjector.kext to /L/E
 * Reboot
+* Done!
 
 ## For modified kexts: Use kexts from Library/Extensions from my repo
 * VoodooI2C
