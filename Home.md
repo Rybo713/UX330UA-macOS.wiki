@@ -3,6 +3,7 @@
 
 ## [Installation](https://github.com/Rybo713/UX330UA-macOS/wiki/Installation)
 ## [Installation (OpenCore Bootloader)](https://github.com/Rybo713/UX330UA-macOS/wiki/Installation-(OpenCore-Bootloader))
+## [Updating to Latest](https://github.com/Rybo713/UX330UA-macOS/wiki/Updating-to-Latest)
 
 ## Credits:
 * hieplpvip (For the amazing Asus Zenbook Guide) https://github.com/hieplpvip/ASUS-ZENBOOK-HACKINTOSH
