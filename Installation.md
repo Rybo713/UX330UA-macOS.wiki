@@ -28,6 +28,12 @@
 ## ForceKextsToLoad
 Looking at your config.plist, you will notice an entry in KernelAndKextPatches/ForceKextsToLoad for IONetworkingFamily.kext and IOGraphicsFamily.kext. This is intended only for installation scenarios and should probably be removed for post-install.
 
+## For HFS+J Support
+Put [HFSPlus.efi](https://raw.githubusercontent.com/JrCs/CloverGrowerPro/master/Files/HFSPlus/X64/HFSPlus.efi) into /drivers64UEFI folder in Clover.
+
+## For SATA3 Drive Support
+Put [SATA-100-Series-Unsupported.kext](https://markwithtech.com/attachment.php?aid=14) into /Kexts/Other in Clover.
+
 ## Credits:
 * hieplpvip (For the amazing Asus Zenbook Guide) https://github.com/hieplpvip/ASUS-ZENBOOK-HACKINTOSH
 * the-darkvoid (For the modified VoodooI2C Kext and CPUFriendDataProvider) https://github.com/the-darkvoid/XPS9360-macOS
